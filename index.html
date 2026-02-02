@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Mis XV Años Ashley</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- FUENTES -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&display=swap" rel="stylesheet">
+
+    <style>
+        *{
+            margin:0;
+            padding:0;
+            box-sizing:border-box;
+        }
+
+        html, body{
+            width:100%;
+            height:100%;
+            background-image: url("fondo2.jpg");
+            background-size: cover;
+            background-position: center;
+            background-repeat: no-repeat;
+            font-family:'Poppins', sans-serif;
+        }
+
+        body{
+            display:flex;
+            justify-content:center;
+            align-items:center;
+            text-align:center;
+            position:relative;
+        }
+
+        /* CONTENEDOR MEJORADO */
+        .contenedor{
+            max-width:480px;
+            padding:50px 35px 45px;
+            background: rgba(0,0,0,0.35);
+            backdrop-filter: blur(7px);
+            -webkit-backdrop-filter: blur(7px);
+            border-radius:30px;
+            box-shadow:
+                0 30px 60px rgba(0,0,0,0.45),
+                inset 0 0 25px rgba(212,175,55,0.15);
+        }
+
+        /* TITULO PREMIUM */
+        .titulo{
+            font-family:'Great Vibes', cursive;
+            font-size:4.3rem;
+            letter-spacing:4px;
+            margin-bottom:12px;
+            padding-top:10px;
+
+            background: linear-gradient(
+                45deg,
+                #7c0000,
+                #fffb00,
+                #fdcf00
+            );
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+
+            text-shadow:
+                0 0 12px rgba(212,175,55,0.6),
+                0 0 28px rgba(192,132,214,0.5);
+
+            animation: brillo 3.5s infinite ease-in-out;
+        }
+
+        @keyframes brillo{
+            0%{
+                text-shadow:
+                    0 0 10px rgba(212,175,55,0.4),
+                    0 0 18px rgba(192,132,214,0.3);
+            }
+            50%{
+                text-shadow:
+                    0 0 22px rgba(212,175,55,0.9),
+                    0 0 35px rgba(192,132,214,0.7);
+            }
+            100%{
+                text-shadow:
+                    0 0 10px rgba(212,175,55,0.4),
+                    0 0 18px rgba(192,132,214,0.3);
+            }
+        }
+
+        .nombre{
+            font-size:1.6rem;
+            color:#ffffff;
+            margin-bottom:30px;
+            letter-spacing:3px;
+            text-shadow:0 0 10px rgba(255,255,255,0.4);
+        }
+
+        /* CARTA */
+        .carta-wrapper{
+            position:relative;
+            display:inline-block;
+            cursor:pointer;
+        }
+
+        .carta-wrapper::before{
+            content:'';
+            position:absolute;
+            inset:-18px;
+            background:linear-gradient(45deg,#e6c46f,#ffffff,#c084d6);
+            filter:blur(26px);
+            opacity:0.85;
+            animation:destello 2.8s infinite;
+            z-index:-1;
+        }
+
+        @keyframes destello{
+            0%{opacity:0.4;}
+            50%{opacity:1;}
+            100%{opacity:0.4;}
+        }
+
+        .carta{
+            width:280px;
+            border-radius:18px;
+            box-shadow:0 35px 70px rgba(255, 255, 255, 0.973);
+            transition:transform 0.45s;
+        }
+
+        .carta-wrapper:hover .carta{
+            transform:scale(1.12) rotate(-1deg);
+        }
+
+        .click{
+            margin-top:25px;
+            font-size:1.05rem;
+            color:#000000;
+            letter-spacing:3px;
+            animation:parpadeo 1.6s infinite;
+        }
+
+        @keyframes parpadeo{
+            0%,100%{opacity:1;}
+            50%{opacity:0.35;}
+        }
+
+        footer{
+            position:fixed;
+            bottom:0;
+            width:100%;
+            padding:9px 0;
+            background:rgba(0,0,0,0.35);
+            backdrop-filter: blur(4px);
+            text-align:center;
+            font-size:0.75rem;
+            color:#ffffff;
+            letter-spacing:1px;
+            z-index:10;
+        }
+
+        @media(max-width:480px){
+            .contenedor{
+                max-width:90%;
+                padding:40px 25px;
+            }
+
+            .titulo{
+                font-size:3.1rem;
+            }
+
+            .carta{
+                width:235px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="contenedor">
+        <div class="titulo">Mis XV Años</div>
+        <div class="nombre">Ashley</div>
+
+        <div class="carta-wrapper">
+           <a href="https://misquinceashleyy.my.canva.site/" target="_blank">
+            <img src="tarjeta.jpg" alt="Carta de invitación" class="carta">
+        </a>
+        </div>
+
+        <div class="click">DA CLICK ✨</div>
+    </div>
+
+    <footer>
+        TKM CHINITA
+    </footer>
+
+</body>
+</html>
